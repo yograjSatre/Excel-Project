@@ -1,2 +1,4 @@
-# Excel-Project
-Kalpana Mobiles, a mobile distributor, requests a comprehensive analysis of its sales team's performance based on the actual and target mobile units sold during the first six months of the year.
+# Kalpana Mobiles Excel-Project
+This project presents a comprehensive sales performance analysis for Kalpana Mobiles, a mobile distributor. The analysis evaluates how individual salespersons and the company as a whole performed against monthly and cumulative sales targets during the first six months of the year.
+
+The project compares actual mobile units sold with predefined sales targets to identify achievements, gaps, trends, and potential areas of concern.
